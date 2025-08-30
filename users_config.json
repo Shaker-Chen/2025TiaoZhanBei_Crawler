@@ -1,0 +1,18 @@
+{
+    "users": [
+      {
+        "id": "1",
+        "name": "用户1",
+        "username": "XXX@qq.com",
+        "password": "XXX",
+        "pushplus_token": "XXX",
+        "enabled": true
+      }
+    ],
+    "settings": {
+      "login_url": "https://2025.tiaozhanbei.net/d49/accounts/login/",
+      "audit_url": "https://2025.tiaozhanbei.net/m424/matchflow/my_projects/",
+      "crawl_interval": 30,
+      "max_projects_per_user": 10
+    }
+  }
